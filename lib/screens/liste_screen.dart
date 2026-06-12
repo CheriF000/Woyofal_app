@@ -10,33 +10,32 @@ class ListeScreen extends StatefulWidget {
 }
 
 class _ListeScreenState extends State<ListeScreen> {
-  final List<Recharge> recharges = [
-    Recharge(
-      id: '1',
-      menage: 'Famille Diop',
-      montantFCFA: 5000,
-      kwhObtenus: 18.5,
-      date: DateTime(2026, 5, 10),
-      type: TypeRecharge.standard,
-    ),
-    Recharge(
-      id: '2',
-      menage: 'Famille Ndiaye',
-      montantFCFA: 3000,
-      kwhObtenus: 11.0,
-      date: DateTime(2026, 5, 15),
-      type: TypeRecharge.urgence,
-    ),
-    Recharge(
-      id: '3',
-      menage: 'Famille Kane',
-      montantFCFA: 10000,
-      kwhObtenus: 37.2,
-      date: DateTime(2026, 6, 1),
-      type: TypeRecharge.standard,
-    ),
-  ];
-
+ final List<Recharge> recharges = [
+  Recharge(
+    id: '1',
+    menage: 'Famille Diallo',
+    montantFCFA: 5000,
+    kwhObtenus: 43.2,
+    date: DateTime(2026, 5, 3),
+    type: TypeRecharge.standard,
+  ),
+  Recharge(
+    id: '2',
+    menage: 'Famille Sow',
+    montantFCFA: 3000,
+    kwhObtenus: 25.9,
+    date: DateTime(2026, 5, 10),
+    type: TypeRecharge.urgence,
+  ),
+  Recharge(
+    id: '3',
+    menage: 'Famille Mbaye',
+    montantFCFA: 10000,
+    kwhObtenus: 86.5,
+    date: DateTime(2026, 5, 18),
+    type: TypeRecharge.standard,
+  ),
+];
   void supprimerRecharge(String id) {
     showDialog(
       context: context,
